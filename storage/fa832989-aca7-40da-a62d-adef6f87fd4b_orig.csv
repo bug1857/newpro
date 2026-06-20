@@ -1,0 +1,2 @@
+event_id,case_id,activity,timestamp,co2e,object_id,object_type
+e1,c1,Order Received,2026-06-16T12:00:00Z,10.0,obj_1,Order

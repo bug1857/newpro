@@ -1,0 +1,42 @@
+# Mac
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+
+# Databases
+*.db
+
+# Environment variables
+.env
+.env.*
+
+# Node
+node_modules/
+
+# Build
+dist/
+build/
+
+# Logs
+*.log
+
+# Storage/generated files
+backend/storage/
+backend/storage/reports/
+
+# Test artifacts
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+
+
+
